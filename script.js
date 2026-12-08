@@ -1,4 +1,4 @@
-const proxyUrl ="https://proxy-key-ih66.onrender.com/chatt";
+const proxyUrl ="https://proxy-key-ih66.onrender.com/chat";
 
 const questionBox = document.getElementById("question");
 const askButton = document.getElementById("ask-btn");
